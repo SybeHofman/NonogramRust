@@ -120,5 +120,6 @@ fn main() -> iced::Result {
     ],
   };
 
+  //main application function
   application(move || board.clone(), update, view).run()
 }
